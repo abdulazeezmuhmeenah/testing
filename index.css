@@ -1,0 +1,41 @@
+body{
+    background-image: url('dog.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+table, th,td {
+    border: 1px solid black;
+}
+p {
+    color: blue;
+}
+
+img{
+    border-radius: 10%;
+}
+
+.dog{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+button {
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 10%;
+}
+
+img {
+    border-radius: 50%;
+}
+
+
+.button {
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 10%;
+}
